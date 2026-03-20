@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bayram Kutlu Olsun</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      animation: slideDown 1.5s ease;
+    }
+
+    p {
+      font-size: 1.3rem;
+      max-width: 600px;
+      opacity: 0.9;
+      animation: fadeIn 3s ease;
+    }
+
+    .container {
+      padding: 50px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(10px);
+      padding: 25px;
+      border-radius: 20px;
+      width: 300px;
+      text-align: center;
+      transition: 0.4s;
+      animation: fadeUp 1.5s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      background: rgba(255,255,255,0.15);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      background: rgba(0,0,0,0.3);
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    @keyframes slideDown {
+      from {transform: translateY(-50px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+
+    @keyframes fadeUp {
+      from {transform: translateY(50px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+
+    /* Floating circles animation */
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.1);
+      animation: float 10s infinite linear;
+    }
+
+    .circle:nth-child(1) {
+      width: 80px;
+      height: 80px;
+      left: 10%;
+      top: 80%;
+    }
+
+    .circle:nth-child(2) {
+      width: 120px;
+      height: 120px;
+      left: 70%;
+      top: 60%;
+      animation-duration: 12s;
+    }
+
+    .circle:nth-child(3) {
+      width: 60px;
+      height: 60px;
+      left: 40%;
+      top: 90%;
+      animation-duration: 8s;
+    }
+
+    @keyframes float {
+      from {transform: translateY(0);} 
+      to {transform: translateY(-800px);} 
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Background animation -->
+  <div class="circle"></div>
+  <div class="circle"></div>
+  <div class="circle"></div>
+
+  <header>
+    <h1>🌙 Bayramınız Mübarek Olsun</h1>
+    <p>Sevdiklerinizle birlikte sağlık, huzur ve mutluluk dolu bir bayram geçirmeniz dileğiyle.</p>
+  </header>
+
+  <section class="container">
+    <div class="card">
+      <h2>✨ Bayram Mesajı</h2>
+      <p>Bu mübarek günler kalbinize huzur ve evinize bereket getirsin.</p>
+    </div>
+
+    <div class="card">
+      <h2>🎁 Dilekler</h2>
+      <p>Hayatınız boyunca sağlık, mutluluk ve başarı sizinle olsun.</p>
+    </div>
+
+    <div class="card">
+      <h2>💫 Sevgi</h2>
+      <p>Sevgi, saygı ve birlik içinde nice bayramlara ulaşmanız dileğiyle.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 theabdoinc - Tüm hakları saklıdır.</p>
+  </footer>
+
+</body>
+</html>
